@@ -1,0 +1,112 @@
+{
+  "converted_to_short_text": [
+    "projects.project_name",
+    "projects.ace_number",
+    "projects.category",
+    "projects.status",
+    "projects.project_coordinator",
+    "projects.linesman_builder",
+    "projects.power_kw_recorded",
+    "projects.estimated_cost",
+    "projects.actual_cost",
+    "projects.input_size",
+    "projects.transformer_summary_recorded",
+    "institutions.institution_name",
+    "institutions.type",
+    "institutions.classification",
+    "institutions.gps_coordinates",
+    "institutions.distance_from_grid",
+    "institutions.technology",
+    "institutions.grid_off_grid",
+    "institutions.mobile_solar_allocation",
+    "institutions.capacity",
+    "institutions.status",
+    "institutions.rollout",
+    "institutions.vcc_date",
+    "institutions.project_name_reference",
+    "institutions.contact_number",
+    "institutions.contact_number_1",
+    "institutions.staff_houses",
+    "institutions.enrollment",
+    "institutions.catchment",
+    "institutions.staff_number",
+    "institutions.constituency",
+    "institutions.number_of_shops",
+    "institutions.voltage",
+    "enquiries.customer_name",
+    "enquiries.contact_name",
+    "enquiries.contact_number_1",
+    "enquiries.contact_number_2",
+    "enquiries.sketch_map",
+    "enquiries.issued_to",
+    "enquiries.project_name_reference",
+    "enquiries.actual_sketch_map",
+    "districts.district_name",
+    "transformers.quantity_recorded",
+    "lines.line_type",
+    "lines.value_recorded"
+  ],
+  "long_text_notes_preserved": [
+    "enquiries.membership_list",
+    "fleet.defects",
+    "institutions.progress",
+    "projects.outstanding_materials",
+    "projects.weekly_progress"
+  ],
+  "phone_fields_converted": [
+    "enquiries.contact_number_1",
+    "enquiries.contact_number_2",
+    "institutions.contact_number"
+  ],
+  "all_records_and_values_verified": true,
+  "record_counts": {
+    "projects": 932,
+    "institutions": 2324,
+    "enquiries": 137,
+    "fleet": 14,
+    "districts": 8,
+    "transformers": 6841,
+    "lines": 2835
+  },
+  "forms_updated": {
+    "frmProjectDetail": {
+      "text_controls": 20,
+      "multiline_notes": [
+        "weekly_progress",
+        "outstanding_materials"
+      ]
+    },
+    "frmInstitutionDetail": {
+      "text_controls": 28,
+      "multiline_notes": [
+        "progress"
+      ]
+    },
+    "frmEnquiryDetail": {
+      "text_controls": 15,
+      "multiline_notes": [
+        "membership_list"
+      ]
+    },
+    "frmFleetDetail": {
+      "text_controls": 6,
+      "multiline_notes": [
+        "defects"
+      ]
+    },
+    "frmDistrictDetail": {
+      "text_controls": 1,
+      "multiline_notes": []
+    },
+    "frmTransformerDetail": {
+      "text_controls": 3,
+      "multiline_notes": []
+    },
+    "frmLineDetail": {
+      "text_controls": 2,
+      "multiline_notes": []
+    }
+  },
+  "saved_form_controls_verified": true,
+  "backup_folder": "Backups\\Before_text_fields_20261218_071800"
+}

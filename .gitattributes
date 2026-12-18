@@ -1,0 +1,3 @@
+*.accdb binary
+*.sqlite3 binary
+*.docx binary

@@ -1,0 +1,11 @@
+{
+  "relationship": "projects.id -> institutions.project_id",
+  "linked_unique_name_and_district_matches": 725,
+  "remaining_for_review": 1599,
+  "institution_count_preserved": 2324,
+  "cascade_delete": false,
+  "original_references_preserved": true,
+  "ui": "Project name dropdown and View institutions button",
+  "trusted_runtime_tested": true,
+  "invalid_project_reference_rejected": true
+}

@@ -1,0 +1,1 @@
+PASS: system pages, imported record counts, viewer/editor permissions, CSRF, stale-edit rejection, audited save, immutable weekly snapshot, filtered XLSX, all report XLSX/DOCX exports, exact reference Word export, invalid-date handling and foreign-key integrity.
